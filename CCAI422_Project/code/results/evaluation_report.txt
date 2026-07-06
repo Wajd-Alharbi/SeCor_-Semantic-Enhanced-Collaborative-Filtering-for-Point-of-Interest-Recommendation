@@ -1,0 +1,138 @@
+
+================================================================================
+COMPREHENSIVE EVALUATION REPORT
+================================================================================
+
+
+SeCor:
+  MSE: 1.7176
+  RMSE: 1.3106
+  MAE: 1.0218
+  Pearson_Correlation: 0.3171
+  Precision@5: 0.8000
+  Recall@5: 0.0006
+  NDCG@5: 0.8539
+  Precision@10: 0.8000
+  Recall@10: 0.0011
+  NDCG@10: 0.8390
+  Precision@20: 0.8500
+  Recall@20: 0.0024
+  NDCG@20: 0.8577
+  Warm_MSE: 1.7176
+  Warm_RMSE: 1.3106
+  Warm_MAE: 1.0218
+  Num_Warm_Items: 10000
+
+CF:
+  MSE: 16.5876
+  RMSE: 4.0728
+  MAE: 3.8626
+  Pearson_Correlation: -0.0067
+  Precision@5: 0.6000
+  Recall@5: 0.0004
+  NDCG@5: 0.6399
+  Precision@10: 0.7000
+  Recall@10: 0.0010
+  NDCG@10: 0.7001
+  Precision@20: 0.8000
+  Recall@20: 0.0023
+  NDCG@20: 0.7681
+  Warm_MSE: 16.5876
+  Warm_RMSE: 4.0728
+  Warm_MAE: 3.8626
+  Num_Warm_Items: 10000
+
+Semantic:
+  MSE: 16.1306
+  RMSE: 4.0163
+  MAE: 3.8028
+  Pearson_Correlation: 0.0076
+  Precision@5: 0.6000
+  Recall@5: 0.0004
+  NDCG@5: 0.4913
+  Precision@10: 0.6000
+  Recall@10: 0.0009
+  NDCG@10: 0.5368
+  Precision@20: 0.7500
+  Recall@20: 0.0021
+  NDCG@20: 0.6627
+  Warm_MSE: 16.1306
+  Warm_RMSE: 4.0163
+  Warm_MAE: 3.8028
+  Num_Warm_Items: 10000
+
+Hybrid:
+  MSE: 16.4355
+  RMSE: 4.0541
+  MAE: 3.8416
+  Pearson_Correlation: 0.0066
+  Precision@5: 0.8000
+  Recall@5: 0.0006
+  NDCG@5: 0.7860
+  Precision@10: 0.9000
+  Recall@10: 0.0013
+  NDCG@10: 0.8611
+  Precision@20: 0.8000
+  Recall@20: 0.0023
+  NDCG@20: 0.8073
+  Warm_MSE: 16.4355
+  Warm_RMSE: 4.0541
+  Warm_MAE: 3.8416
+  Num_Warm_Items: 10000
+
+KNN:
+  MSE: 16.5876
+  RMSE: 4.0728
+  MAE: 3.8626
+  Pearson_Correlation: nan
+  Precision@5: 1.0000
+  Recall@5: 0.0007
+  NDCG@5: 0.7026
+  Precision@10: 0.7000
+  Recall@10: 0.0010
+  NDCG@10: 0.7026
+  Precision@20: 0.8000
+  Recall@20: 0.0023
+  NDCG@20: 0.7026
+  Warm_MSE: 16.5876
+  Warm_RMSE: 4.0728
+  Warm_MAE: 3.8626
+  Num_Warm_Items: 10000
+
+Popularity:
+  MSE: 16.5876
+  RMSE: 4.0728
+  MAE: 3.8626
+  Pearson_Correlation: nan
+  Precision@5: 1.0000
+  Recall@5: 0.0007
+  NDCG@5: 0.7026
+  Precision@10: 0.7000
+  Recall@10: 0.0010
+  NDCG@10: 0.7026
+  Precision@20: 0.8000
+  Recall@20: 0.0023
+  NDCG@20: 0.7026
+  Warm_MSE: 16.5876
+  Warm_RMSE: 4.0728
+  Warm_MAE: 3.8626
+  Num_Warm_Items: 10000
+
+ContentBased:
+  MSE: 16.5876
+  RMSE: 4.0728
+  MAE: 3.8626
+  Pearson_Correlation: nan
+  Precision@5: 1.0000
+  Recall@5: 0.0007
+  NDCG@5: 0.7026
+  Precision@10: 0.7000
+  Recall@10: 0.0010
+  NDCG@10: 0.7026
+  Precision@20: 0.8000
+  Recall@20: 0.0023
+  NDCG@20: 0.7026
+  Warm_MSE: 16.5876
+  Warm_RMSE: 4.0728
+  Warm_MAE: 3.8626
+  Num_Warm_Items: 10000

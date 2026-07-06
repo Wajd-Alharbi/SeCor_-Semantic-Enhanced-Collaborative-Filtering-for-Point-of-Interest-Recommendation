@@ -1,0 +1,170 @@
+[
+    {
+        "params": {
+            "embedding_dim": 128,
+            "hidden_dim": 128,
+            "dropout": 0.0,
+            "learning_rate": 0.001,
+            "weight_decay": 1e-05,
+            "num_epochs": 10,
+            "batch_size": 32,
+            "patience": 3
+        },
+        "metrics": {
+            "MSE": 1.6575970649719238,
+            "RMSE": 1.2874770164489746,
+            "MAE": 0.9877007603645325,
+            "Cold_Start_MSE": 0.0,
+            "Warm_MSE": 1.6575970649719238,
+            "Num_Samples": 10000,
+            "Num_Cold_Start": 0.0
+        }
+    },
+    {
+        "params": {
+            "embedding_dim": 128,
+            "hidden_dim": 128,
+            "dropout": 0.0,
+            "learning_rate": 0.0005,
+            "weight_decay": 1e-05,
+            "num_epochs": 10,
+            "batch_size": 32,
+            "patience": 3
+        },
+        "metrics": {
+            "MSE": 1.680131196975708,
+            "RMSE": 1.2961987257003784,
+            "MAE": 0.9807829856872559,
+            "Cold_Start_MSE": 0.0,
+            "Warm_MSE": 1.680131196975708,
+            "Num_Samples": 10000,
+            "Num_Cold_Start": 0.0
+        }
+    },
+    {
+        "params": {
+            "embedding_dim": 128,
+            "hidden_dim": 128,
+            "dropout": 0.1,
+            "learning_rate": 0.001,
+            "weight_decay": 1e-05,
+            "num_epochs": 10,
+            "batch_size": 32,
+            "patience": 3
+        },
+        "metrics": {
+            "MSE": 1.772376537322998,
+            "RMSE": 1.3313063383102417,
+            "MAE": 1.003843069076538,
+            "Cold_Start_MSE": 0.0,
+            "Warm_MSE": 1.772376537322998,
+            "Num_Samples": 10000,
+            "Num_Cold_Start": 0.0
+        }
+    },
+    {
+        "params": {
+            "embedding_dim": 128,
+            "hidden_dim": 128,
+            "dropout": 0.1,
+            "learning_rate": 0.0005,
+            "weight_decay": 1e-05,
+            "num_epochs": 10,
+            "batch_size": 32,
+            "patience": 3
+        },
+        "metrics": {
+            "MSE": 1.6581951379776,
+            "RMSE": 1.2877092361450195,
+            "MAE": 1.0079408884048462,
+            "Cold_Start_MSE": 0.0,
+            "Warm_MSE": 1.6581951379776,
+            "Num_Samples": 10000,
+            "Num_Cold_Start": 0.0
+        }
+    },
+    {
+        "params": {
+            "embedding_dim": 128,
+            "hidden_dim": 256,
+            "dropout": 0.0,
+            "learning_rate": 0.001,
+            "weight_decay": 1e-05,
+            "num_epochs": 10,
+            "batch_size": 32,
+            "patience": 3
+        },
+        "metrics": {
+            "MSE": 1.7344459295272827,
+            "RMSE": 1.316983699798584,
+            "MAE": 0.9787415266036987,
+            "Cold_Start_MSE": 0.0,
+            "Warm_MSE": 1.7344459295272827,
+            "Num_Samples": 10000,
+            "Num_Cold_Start": 0.0
+        }
+    },
+    {
+        "params": {
+            "embedding_dim": 128,
+            "hidden_dim": 256,
+            "dropout": 0.0,
+            "learning_rate": 0.0005,
+            "weight_decay": 1e-05,
+            "num_epochs": 10,
+            "batch_size": 32,
+            "patience": 3
+        },
+        "metrics": {
+            "MSE": 1.7373435497283936,
+            "RMSE": 1.3180832862854004,
+            "MAE": 0.9790253639221191,
+            "Cold_Start_MSE": 0.0,
+            "Warm_MSE": 1.7373435497283936,
+            "Num_Samples": 10000,
+            "Num_Cold_Start": 0.0
+        }
+    },
+    {
+        "params": {
+            "embedding_dim": 128,
+            "hidden_dim": 256,
+            "dropout": 0.1,
+            "learning_rate": 0.001,
+            "weight_decay": 1e-05,
+            "num_epochs": 10,
+            "batch_size": 32,
+            "patience": 3
+        },
+        "metrics": {
+            "MSE": 1.6697160005569458,
+            "RMSE": 1.2921749353408813,
+            "MAE": 1.0161476135253906,
+            "Cold_Start_MSE": 0.0,
+            "Warm_MSE": 1.6697160005569458,
+            "Num_Samples": 10000,
+            "Num_Cold_Start": 0.0
+        }
+    },
+    {
+        "params": {
+            "embedding_dim": 128,
+            "hidden_dim": 256,
+            "dropout": 0.1,
+            "learning_rate": 0.0005,
+            "weight_decay": 1e-05,
+            "num_epochs": 10,
+            "batch_size": 32,
+            "patience": 3
+        },
+        "metrics": {
+            "MSE": 1.7655426263809204,
+            "RMSE": 1.3287372589111328,
+            "MAE": 1.0714691877365112,
+            "Cold_Start_MSE": 0.0,
+            "Warm_MSE": 1.7655426263809204,
+            "Num_Samples": 10000,
+            "Num_Cold_Start": 0.0
+        }
+    }
+]
